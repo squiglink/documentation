@@ -2,7 +2,7 @@
   "name": "squiglink-documentation",
   "dependencies": {
     "vitepress": "^1.6.4",
-    "vitepress-openapi": "^0.1.20"
+    "vitepress-openapi": "^0.2.1"
   },
   "devDependencies": {
     "oxfmt": "^0.49.0",
